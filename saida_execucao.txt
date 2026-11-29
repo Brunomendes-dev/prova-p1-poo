@@ -1,0 +1,13 @@
+Carga[rastreio=ORB-101-SP, categoria=CRIOGENICA, peso=2.5kg, seguro=R$ 450.00]
+Carga[rastreio=ORB-104-PR, categoria=BIOLOGICA, peso=15.0kg, seguro=R$ 300.00]
+Modulo 'MOD-ALFA-01' cadastrado na base com capacidade de 3 cargas.
+Carga ORB-101-SP carregada no modulo com sucesso.
+Carga ORB-102-RJ carregada no modulo com sucesso.
+Carga ORB-103-MG carregada no modulo com sucesso.
+Excecao capturada: Modulo 'MOD-ALFA-01' atingiu a capacidade maxima de 3 cargas.
+Modulo localizado na base: MOD-ALFA-01
+Seguro total do modulo: R$ 1420.00
+Cargas CRIOGENICA: 2
+Seguro de cargas criticas (CRIOGENICA > 5kg): R$ 850.00
+Tamanho do manifesto (HashSet): 2
+Construtor validado: Codigo de rastreio da carga nao pode ser nulo ou vazio.
